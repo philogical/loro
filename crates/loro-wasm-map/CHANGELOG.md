@@ -1,5 +1,11 @@
 # loro-crdt-map
 
+## 1.21.2
+
+### Patch Changes
+
+- ad8a3e2: Fix an O(N) per-round DAG walk regression in `_find_meet_and_mode` during concurrent bidirectional syncs by terminating the walk as soon as either side has no remaining entries in the queue.
+
 ## 1.21.1
 
 ### Patch Changes
